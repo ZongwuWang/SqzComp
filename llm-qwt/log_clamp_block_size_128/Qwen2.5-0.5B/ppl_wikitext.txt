@@ -1,0 +1,15 @@
+trd wikitext PPL: 14.963773727416992, epchs=3, trn_bth_size=16, grat_acc_stp=32 lrn_rate=5e-05
+>>> RUNNING TIME wikitext: 0h-14m-33s  08/21/2025, 20:25:18
+
+trd wikitext PPL: 18.926620483398438, epchs=1, trn_bth_size=2, grat_acc_stp=32 lrn_rate=5e-05
+>>> RUNNING TIME wikitext: 0h-5m-59s  08/23/2025, 00:59:25
+
+base PPL: 9.35757064819336
+>>> RUNNING TIME wikitext: 0h-0m-31s  08/23/2025, 10:14:18
+
+base PPL: 9.35757064819336
+>>> RUNNING TIME wikitext: 0h-1m-2s  08/23/2025, 19:33:57
+
+base PPL: 9.35757064819336
+>>> RUNNING TIME wikitext: 0h-0m-30s  08/23/2025, 19:39:11
+

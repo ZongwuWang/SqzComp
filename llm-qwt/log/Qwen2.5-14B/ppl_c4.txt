@@ -1,0 +1,12 @@
+clamp PPL CBS=64: 12.403558731079102
+>>> RUNNING TIME c4: 0h-9m-49s  08/30/2025, 11:52:30
+
+clp qwt PPL CBS=64: 40.77654266357422, trn_spls=128, lyr_qt_qwt=[35, 44, 45, 46, 47], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-29m-53s  08/30/2025, 15:30:34
+
+clp qwt PPL CBS=64: 44.00900650024414, trn_spls=128, lyr_qt_qwt=[35, 44, 45, 46, 47], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-26m-9s  09/02/2025, 00:03:45
+
+clp qwt PPL CBS=64: 32.87919998168945, trn_spls=256, lyr_qt_qwt=[35, 44, 45, 46, 47], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-43m-7s  09/02/2025, 15:32:31
+

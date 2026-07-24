@@ -1,0 +1,39 @@
+clamp PPL CBS=64: 10.124674797058105
+>>> RUNNING TIME wikitext: 0h-3m-32s  08/30/2025, 11:06:40
+
+clp qwt PPL CBS=64: 6.973238945007324, trn_spls=128, lyr_qt_qwt=[12, 13, 14, 17, 19, 21, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-12m-52s  08/30/2025, 12:46:29
+
+trd wikitext PPL: 6.970548152923584, epchs=1, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-07
+>>> RUNNING TIME wikitext: 0h-22m-25s  08/30/2025, 17:09:40
+
+trd wikitext PPL: 6.975180625915527, epchs=2, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-07
+>>> RUNNING TIME wikitext: 0h-32m-8s  08/31/2025, 02:03:35
+
+clp qwt PPL CBS=64: 7.629368305206299, trn_spls=128, lyr_qt_qwt=[10000], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-14m-48s  08/31/2025, 11:49:21
+
+clp qwt PPL CBS=64: 6.947691917419434, trn_spls=128, lyr_qt_qwt=[19, 21, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-12m-32s  08/31/2025, 12:16:19
+
+clp qwt PPL CBS=64: 6.947691917419434, trn_spls=128, lyr_qt_qwt=[19, 21, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-12m-27s  08/31/2025, 13:03:11
+
+clp qwt PPL CBS=64: 6.894608974456787, trn_spls=256, lyr_qt_qwt=[19, 21, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-27m-57s  08/31/2025, 15:11:46
+
+clp qwt PPL CBS=64: 6.826664447784424, trn_spls=256, lyr_qt_qwt=[24, 25, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-48m-38s  08/31/2025, 19:00:23
+
+clp qwt PPL CBS=64: 6.8601884841918945, trn_spls=512, lyr_qt_qwt=[24, 25, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-40m-16s  09/01/2025, 21:17:50
+
+trd wikitext PPL: 6.842495918273926, epchs=1, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-45m-4s  09/02/2025, 04:04:46
+
+base PPL: 5.583596706390381
+W4A8 PPL: 7.959228038787842
+clamp PPL CBS=64: 14.252935409545898
+clp qwt PPL CBS=64: 7.728875637054443, trn_spls=512, lyr_qt_qwt=[24, 25, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-32m-11s  07/24/2026, 02:14:27
+

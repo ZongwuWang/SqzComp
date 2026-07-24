@@ -1,0 +1,48 @@
+base PPL: 7.973823070526123
+W4A4 PPL: 95.15046691894531
+quant PPL: 9.53181266784668
+clamp PPL: 15.162515640258789
+clp qwt PPL: 9.155707359313965, trn_spls=256, lyr_qt_qwt=[20], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME: 0h-5m-16s  07/12/2025, 21:51:54
+
+============== C4 ======================
+base PPL: 9.445204734802246
+W4A4 PPL: 95.88050842285156
+quant PPL: 11.220757484436035
+clamp PPL: 19.778671264648438
+clp qwt PPL: 10.721504211425781, trn_spls=256, lyr_qt_qwt=[20, 21], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME: 0h-5m-8s  07/15/2025, 14:45:52
+
+
+trd wikitext PPL: 8.956650733947754, epochs=6, trn_batch_size=16, gradt_acc_steps=16
+>>> RUNNING TIME wikitext: 0h-42m-27s  07/23/2025, 01:23:20
+
+
+trd wikitext PPL: 9.072916984558105, epchs=1, trn_bth_size=32, grat_acc_stp=8 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-10m-51s  07/23/2025, 19:09:18
+
+trd wikitext PPL: 9.047553062438965, epchs=2, trn_bth_size=32, grat_acc_stp=8 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-13m-39s  07/23/2025, 20:06:16
+
+trd wikitext PPL: 9.02786922454834, epchs=3, trn_bth_size=32, grat_acc_stp=8 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-16m-33s  07/23/2025, 21:25:22
+
+trd wikitext PPL: 9.017915725708008, epchs=4, trn_bth_size=32, grat_acc_stp=8 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-18m-58s  07/23/2025, 23:04:39
+
+trd wikitext PPL: 9.014822959899902, epchs=5, trn_bth_size=32, grat_acc_stp=8 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-21m-41s  07/24/2025, 01:04:36
+
+
+trd c4 PPL: 10.716437339782715, epchs=1, trn_bth_size=32, grat_acc_stp=16 lrn_rate=8e-06
+>>> RUNNING TIME c4: 0h-31m-27s  07/27/2025, 00:01:08
+
+trd c4 PPL: 10.718605995178223, epchs=2, trn_bth_size=32, grat_acc_stp=16 lrn_rate=8e-06
+>>> RUNNING TIME c4: 0h-54m-6s  07/27/2025, 03:45:20
+
+trd c4 PPL: 10.747918128967285, epchs=3, trn_bth_size=32, grat_acc_stp=16 lrn_rate=8e-06
+>>> RUNNING TIME c4: 1h-17m-11s  07/27/2025, 10:34:12
+
+trd c4 PPL: 10.785574913024902, epchs=4, trn_bth_size=32, grat_acc_stp=16 lrn_rate=8e-06
+>>> RUNNING TIME c4: 1h-39m-29s  07/27/2025, 20:26:05
+

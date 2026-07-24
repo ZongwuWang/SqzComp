@@ -1,0 +1,28 @@
+base
+| Tasks  |Version|Filter|n-shot|    Metric     |   |Value |   |Stderr|
+|--------|------:|------|-----:|---------------|---|-----:|---|------|
+|wikitext|      2|none  |     0|bits_per_byte  |↓  |0.5854|±  |   N/A|
+|        |       |none  |     0|byte_perplexity|↓  |1.5005|±  |   N/A|
+|        |       |none  |     0|word_perplexity|↓  |8.7583|±  |   N/A|
+W4A8
+| Tasks  |Version|Filter|n-shot|    Metric     |   |Value |   |Stderr|
+|--------|------:|------|-----:|---------------|---|-----:|---|------|
+|wikitext|      2|none  |     0|bits_per_byte  |↓  |0.5854|±  |   N/A|
+|        |       |none  |     0|byte_perplexity|↓  |1.5005|±  |   N/A|
+|        |       |none  |     0|word_perplexity|↓  |8.7583|±  |   N/A|
+>>> RUNNING TIME wikitext: 0h-2m-9s  03/17/2026, 09:02:33
+
+base
+| Tasks  |Version|Filter|n-shot|    Metric     |   |Value |   |Stderr|
+|--------|------:|------|-----:|---------------|---|-----:|---|------|
+|wikitext|      2|none  |     0|bits_per_byte  |↓  |0.5854|±  |   N/A|
+|        |       |none  |     0|byte_perplexity|↓  |1.5005|±  |   N/A|
+|        |       |none  |     0|word_perplexity|↓  |8.7583|±  |   N/A|
+W4A8
+| Tasks  |Version|Filter|n-shot|    Metric     |   |Value |   |Stderr|
+|--------|------:|------|-----:|---------------|---|-----:|---|------|
+|wikitext|      2|none  |     0|bits_per_byte  |↓  |0.5982|±  |   N/A|
+|        |       |none  |     0|byte_perplexity|↓  |1.5139|±  |   N/A|
+|        |       |none  |     0|word_perplexity|↓  |9.1833|±  |   N/A|
+>>> RUNNING TIME wikitext: 0h-3m-12s  03/17/2026, 09:11:44
+

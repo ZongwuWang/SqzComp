@@ -1,0 +1,34 @@
+
+==========train quant qwt=====piqa======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.78753, quant_loss:      0.00021
+1 r2_score:        0.96141, quant_loss:      0.77110
+2 r2_score:        0.95787, quant_loss:      0.18352
+3 r2_score:        0.94746, quant_loss:      0.18396
+4 r2_score:        0.93105, quant_loss:      0.19778, qwt_mse:      0.01350
+5 r2_score:      -15.37810, quant_loss:      0.01585
+6 r2_score:        0.18266, quant_loss:      0.01828, qwt_mse:      0.01528
+7 r2_score:        0.26824, quant_loss:      0.01813, qwt_mse:      0.01317
+8 r2_score:       -0.68664, quant_loss:      0.01628
+9 r2_score:        0.19593, quant_loss:      0.01830, qwt_mse:      0.01476
+10 r2_score:      -64.97013, quant_loss:      0.01873
+11 r2_score:        0.03253, quant_loss:      0.02035, qwt_mse:      0.01923
+12 r2_score:        0.27822, quant_loss:      0.02459, qwt_mse:      0.01793
+13 r2_score:        0.18637, quant_loss:      0.02183, qwt_mse:      0.01686
+14 r2_score:        0.10830, quant_loss:      0.02239, qwt_mse:      0.01873
+15 r2_score:        0.13581, quant_loss:      0.02578, qwt_mse:      0.02047
+16 r2_score:        0.10609, quant_loss:      0.03155, qwt_mse:      0.02595
+17 r2_score:        0.08497, quant_loss:      0.03573, qwt_mse:      0.03020
+18 r2_score:        0.09247, quant_loss:      0.04248, qwt_mse:      0.03590
+19 r2_score:        0.02919, quant_loss:      0.05046, qwt_mse:      0.04581
+20 r2_score:       -0.00370, quant_loss:      0.06460
+21 r2_score:       -0.22776, quant_loss:      0.06718
+22 r2_score:       -0.85808, quant_loss:      0.09141
+23 r2_score:   -10352.15692, quant_loss:      0.10662
+24 r2_score:       -1.70527, quant_loss:      0.12375
+25 r2_score:        0.07176, quant_loss:      0.13340, qwt_mse:      0.12101
+26 r2_score:        0.23248, quant_loss:      0.15274, qwt_mse:      0.11280
+27 r2_score:       -0.07014, quant_loss:      0.13385
+28 r2_score:        0.06941, quant_loss:      0.17391, qwt_mse:      0.15456
+29 r2_score:    -2786.47865, quant_loss:      0.21413
+30 r2_score:        0.98367, quant_loss:     22.42940, qwt_mse:      0.35748
+31 r2_score:        0.38318, quant_loss:      0.75547, qwt_mse:      0.45181

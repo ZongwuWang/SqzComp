@@ -1,0 +1,59 @@
+
+==========Quant MSE=====wikitext======= lyr_qt_qwt=[10000], ect_lyr=[10000]
+0 quant_loss:      0.00051 
+1 quant_loss:      0.00125 
+2 quant_loss:      0.05679 
+3 quant_loss:      0.01261 
+4 quant_loss:      0.00633 
+5 quant_loss:      0.00364 
+6 quant_loss:      0.00355 
+7 quant_loss:      0.00665 
+8 quant_loss:      0.00956 
+9 quant_loss:      0.06346 
+10 quant_loss:      0.04170 
+11 quant_loss:      0.03206 
+12 quant_loss:      0.08214 
+13 quant_loss:      0.06422 
+14 quant_loss:      0.03137 
+15 quant_loss:      0.02909 
+16 quant_loss:      0.03125 
+17 quant_loss:      0.01267 
+18 quant_loss:      0.06620 
+19 quant_loss:      0.08544 
+20 quant_loss:      0.04944 
+21 quant_loss:      0.11683 
+22 quant_loss:      0.25129 
+23 quant_loss:      1.25982 
+
+
+
+
+
+==========Clamp MSE=====wikitext======= lyr_qt_qwt=[10000], ect_lyr=[10000]
+0 quant_loss:      0.00206 
+1 quant_loss:      0.00334 
+2 quant_loss:      0.07194 
+3 quant_loss:      0.03907 
+4 quant_loss:      0.02046 
+5 quant_loss:      0.00827 
+6 quant_loss:      0.01895 
+7 quant_loss:      0.00864 
+8 quant_loss:      0.03306 
+9 quant_loss:      0.09855 
+10 quant_loss:      0.05858 
+11 quant_loss:      0.05182 
+12 quant_loss:      0.13995 
+13 quant_loss:      0.08826 
+14 quant_loss:      0.04417 
+15 quant_loss:      0.04153 
+16 quant_loss:      0.04323 
+17 quant_loss:      0.03727 
+18 quant_loss:      0.08769 
+19 quant_loss:      0.18263 
+20 quant_loss:      0.14919 
+21 quant_loss:      0.26023 
+22 quant_loss:      0.40278 
+23 quant_loss:      3.40023 
+
+
+

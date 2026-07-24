@@ -1,0 +1,42 @@
+trd wikitext PPL: 5.774908065795898, epchs=1, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-23m-8s  08/19/2025, 21:51:37
+
+trd wikitext PPL: 5.791737079620361, epchs=2, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-35m-17s  08/19/2025, 22:31:26
+
+trd wikitext PPL: 5.774999618530273, epchs=3, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-39m-20s  08/19/2025, 23:26:05
+
+trd wikitext PPL: 5.779804229736328, epchs=4, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-47m-47s  08/20/2025, 00:23:42
+
+trd wikitext PPL: 5.78806209564209, epchs=5, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-56m-6s  08/20/2025, 01:32:20
+
+clp qwt PPL: 224819.546875, trn_spls=2, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-1m-18s  08/22/2025, 23:53:23
+
+clp qwt PPL: 224819.546875, trn_spls=2, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-1m-17s  08/23/2025, 00:29:48
+
+clp qwt PPL: 224819.546875, trn_spls=2, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-1m-17s  08/23/2025, 00:41:39
+
+>>> RUNNING TIME wikitext: 0h-1m-45s  08/28/2025, 16:21:37
+
+clamp PPL CBS=32: 6.622738361358643
+clp qwt PPL CBS=32: 16.100021362304688, trn_spls=128, lyr_qt_qwt=[10000], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-15m-21s  08/29/2025, 19:12:52
+
+clamp PPL CBS=32: 6.622738361358643
+clp qwt PPL CBS=32: 5.733463764190674, trn_spls=128, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-15m-12s  08/29/2025, 19:30:06
+
+clamp PPL CBS=64: 6.980364799499512
+clp qwt PPL CBS=64: 5.7608866691589355, trn_spls=128, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-17m-49s  08/29/2025, 19:45:24
+
+clamp PPL CBS=256: 8.181757926940918
+clp qwt PPL CBS=256: 5.77496862411499, trn_spls=128, lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME wikitext: 0h-14m-46s  08/29/2025, 20:03:19
+

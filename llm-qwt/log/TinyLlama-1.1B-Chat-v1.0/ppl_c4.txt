@@ -1,0 +1,33 @@
+clamp PPL CBS=64: 13.130820274353027
+>>> RUNNING TIME c4: 0h-1m-35s  08/30/2025, 10:56:11
+
+clp qwt PPL CBS=64: 9.973292350769043, trn_spls=256, lyr_qt_qwt=[1, 2, 11, 17, 18, 20, 21], ect_lyr=[10000]
+>>> RUNNING TIME c4: 0h-8m-32s  08/30/2025, 12:11:02
+
+trd c4 PPL: 9.984867095947266, epchs=1, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 0h-33m-45s  08/30/2025, 14:33:49
+
+trd c4 PPL: 9.986495971679688, epchs=2, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 0h-54m-33s  08/30/2025, 21:44:34
+
+trd c4 PPL: 9.984000205993652, epchs=3, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 1h-18m-22s  08/31/2025, 09:41:33
+
+trd c4 PPL: 9.952960968017578, epchs=1, trn_bth_size=16, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME c4: 0h-20m-37s  09/01/2025, 10:20:18
+
+clp qwt PPL CBS=64: 9.954263687133789, trn_spls=256, lyr_qt_qwt=[1, 2, 11, 17, 18, 20, 21], ect_lyr=[10000]
+>>> RUNNING TIME c4: 0h-8m-9s  09/01/2025, 21:09:35
+
+trd c4 PPL: 9.952960968017578, epchs=1, trn_bth_size=16, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME c4: 0h-20m-36s  09/02/2025, 00:30:00
+
+trd c4 PPL: 9.949226379394531, epchs=2, trn_bth_size=16, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME c4: 0h-32m-56s  09/02/2025, 07:34:26
+
+base PPL: 8.028730392456055
+W4A8 PPL: 9.131489753723145
+clamp PPL CBS=64: 12.45772933959961
+clp qwt PPL CBS=64: 8.737156867980957, trn_spls=256, lyr_qt_qwt=[1, 2, 11, 17, 18, 20, 21], ect_lyr=[10000]
+>>> RUNNING TIME c4: 0h-4m-32s  07/24/2026, 01:23:33
+

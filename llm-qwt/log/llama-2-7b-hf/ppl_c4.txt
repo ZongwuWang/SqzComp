@@ -1,0 +1,45 @@
+clamp PPL CBS=64: 8.770340919494629
+>>> RUNNING TIME c4: 0h-5m-0s  08/30/2025, 11:01:35
+
+clp qwt PPL CBS=64: 7.262872219085693, trn_spls=128, lyr_qt_qwt=[13, 14, 24, 29, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-13m-49s  08/30/2025, 12:32:35
+
+trd c4 PPL: 7.274206638336182, epchs=1, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 1h-37m-3s  08/30/2025, 15:32:32
+
+trd c4 PPL: 7.276934623718262, epchs=2, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 2h-53m-38s  08/30/2025, 23:09:52
+
+trd c4 PPL: 7.285549640655518, epchs=3, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 4h-29m-43s  08/31/2025, 11:43:38
+
+clp qwt PPL CBS=32: 7.222009658813477, trn_spls=256, lyr_qt_qwt=[13, 14, 24, 29, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-22m-28s  09/01/2025, 14:54:04
+
+clp qwt PPL CBS=64: 7.212471961975098, trn_spls=256, lyr_qt_qwt=[13, 14, 24, 29, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-22m-8s  09/01/2025, 15:16:37
+
+clp qwt PPL CBS=128: 7.238420486450195, trn_spls=256, lyr_qt_qwt=[13, 14, 24, 29, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-21m-54s  09/01/2025, 15:38:51
+
+trd c4 PPL: 7.257030963897705, epchs=1, trn_bth_size=16, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME c4: 1h-4m-33s  09/02/2025, 01:07:29
+
+trd c4 PPL: 7.219141006469727, epchs=1, trn_bth_size=32, grat_acc_stp=32 lrn_rate=1e-06
+>>> RUNNING TIME c4: 1h-2m-51s  09/02/2025, 16:58:40
+
+trd c4 PPL: 7.226847171783447, epchs=2, trn_bth_size=32, grat_acc_stp=32 lrn_rate=1e-06
+>>> RUNNING TIME c4: 1h-43m-37s  09/02/2025, 18:37:39
+
+trd c4 PPL: 7.223983287811279, epchs=1, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 1h-2m-8s  09/02/2025, 20:27:05
+
+trd c4 PPL: 7.224381923675537, epchs=2, trn_bth_size=32, grat_acc_stp=32 lrn_rate=5e-07
+>>> RUNNING TIME c4: 1h-44m-58s  09/02/2025, 23:35:50
+
+base PPL: 6.402820587158203
+W4A8 PPL: 7.02644681930542
+clamp PPL CBS=64: 8.482834815979004
+clp qwt PPL CBS=64: 6.834295749664307, trn_spls=256, lyr_qt_qwt=[13, 14, 24, 29, 30, 31], ect_lyr=[0, 1, 2, 3]
+>>> RUNNING TIME c4: 0h-15m-24s  07/24/2026, 01:58:41
+

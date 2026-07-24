@@ -1,0 +1,33 @@
+base PPL: 4.885458946228027
+W4A8 PPL: 5.014717102050781
+clamp PPL: 6.484167575836182
+>>> RUNNING TIME wikitext: 0h-9m-34s  08/22/2025, 18:21:51
+
+clp qwt PPL: 5.262425422668457, trn_spls=128, lyr_qt_qwt=[25, 33, 36, 37, 39], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-21m-40s  08/22/2025, 20:38:02
+
+clp qwt PPL: 5.378236770629883, trn_spls=128, lyr_qt_qwt=[10000], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-21m-33s  08/22/2025, 23:18:50
+
+clp qwt PPL: 5.327027320861816, trn_spls=128, lyr_qt_qwt=[1], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-21m-46s  08/23/2025, 11:13:38
+
+
+clp qwt PPL: 5.32858419418335, trn_spls=128, lyr_qt_qwt=[1, 3], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-27m-39s  08/24/2025, 12:28:20
+
+clp qwt PPL: 5.307977676391602, trn_spls=128, lyr_qt_qwt=[1, 19], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-20m-50s  08/24/2025, 15:18:17
+
+>>> RUNNING TIME wikitext: 0h-2m-35s  08/24/2025, 16:15:02
+
+W4A8 PPL: 5.322811603546143
+clp qwt PPL: 5.578930854797363, trn_spls=128, lyr_qt_qwt=[1, 19, 26], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-22m-9s  08/24/2025, 17:00:30
+
+clp qwt PPL: 5.570329189300537, trn_spls=128, lyr_qt_qwt=[1, 19, 26, 33], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-22m-32s  08/24/2025, 19:15:56
+
+clp qwt PPL: 5.569538593292236, trn_spls=128, lyr_qt_qwt=[1, 19, 26, 27], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-17m-37s  08/24/2025, 20:48:59
+

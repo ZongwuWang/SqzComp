@@ -1,0 +1,36 @@
+trd wikitext PPL: 6.882324695587158, epchs=1, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-06
+>>> RUNNING TIME wikitext: 0h-27m-16s  08/20/2025, 18:29:15
+
+trd wikitext PPL: 6.8818230628967285, epchs=2, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-06
+>>> RUNNING TIME wikitext: 0h-32m-23s  08/20/2025, 19:40:39
+
+trd wikitext PPL: 6.880239009857178, epchs=3, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-06
+>>> RUNNING TIME wikitext: 0h-38m-57s  08/20/2025, 21:13:40
+
+trd wikitext PPL: 6.862936019897461, epchs=1, trn_bth_size=8, grat_acc_stp=64 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-22m-56s  08/21/2025, 10:50:38
+
+trd wikitext PPL: 6.861572265625, epchs=2, trn_bth_size=8, grat_acc_stp=64 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-34m-14s  08/21/2025, 11:46:50
+
+trd wikitext PPL: 6.875133037567139, epchs=3, trn_bth_size=8, grat_acc_stp=64 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-41m-51s  08/21/2025, 13:03:07
+
+trd wikitext PPL: 6.880098819732666, epchs=1, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-05
+>>> RUNNING TIME wikitext: 0h-21m-11s  08/21/2025, 14:54:59
+
+trd wikitext PPL: 6.91762638092041, epchs=2, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-05
+>>> RUNNING TIME wikitext: 0h-30m-30s  08/21/2025, 15:24:07
+
+trd wikitext PPL: 6.968159198760986, epchs=3, trn_bth_size=8, grat_acc_stp=64 lrn_rate=1e-05
+>>> RUNNING TIME wikitext: 0h-41m-13s  08/21/2025, 16:06:26
+
+trd wikitext PPL: 6.865318775177002, epchs=1, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-22m-40s  08/21/2025, 20:43:57
+
+trd wikitext PPL: 6.855376720428467, epchs=2, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-33m-9s  08/21/2025, 21:06:42
+
+trd wikitext PPL: 6.856812477111816, epchs=3, trn_bth_size=8, grat_acc_stp=128 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-44m-0s  08/21/2025, 21:39:57
+

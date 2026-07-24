@@ -1,0 +1,13 @@
+accelerate==1.10.0
+datasets==3.6.0
+huggingface-hub==0.34.4
+matplotlib==3.10.5
+numpy==2.0.1
+pandas==2.3.1
+safetensors==0.6.2
+scipy==1.15.3
+sentencepiece==0.2.1
+tokenizers==0.19.1
+torch==2.5.0
+tqdm==4.67.1
+transformers==4.40.0

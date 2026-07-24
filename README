@@ -1,0 +1,47 @@
+SqzAct Artifact Evaluation README
+
+This artifact accompanies the CASES 2026 paper "SqzAct: Taming Activation
+Outliers for Efficient 4-bit LLM Inference via Block-Level Squeezing."
+
+Contents:
+- cases26-paper195.pdf: accepted paper draft.
+- llm-qwt/: SqzAct LLM quantization, compensation fine-tuning, PPL, zero-shot,
+  and figure code.
+- mant_algo/: MANT, OliVe, SPARK, and W4A8 baseline code.
+- simulator/: cycle/energy simulator and hardware result CSVs.
+- ae/: Artifact Evaluation wrappers, smoke tests, summary, visualization, and
+  hardware/runtime estimation scripts.
+
+Quick checks:
+  ./ae/smoke.sh
+  ./ae/reproduce_all.sh --estimate-only
+  ./ae/visualize_all.sh
+
+One-command reproduction:
+  export SQZACT_MODEL_ROOT=/path/to/huggingface/checkpoints
+  export SQZACT_C4_VALIDATION=/path/to/c4-validation.00000-of-00008.json.gz
+  export SQZACT_C4_TRAIN=/path/to/c4-train.00000-of-01024.json.gz
+  export SQZACT_LLM_PYTHON="conda run -n qwen python"
+  export SQZACT_BASELINE_PYTHON="conda run -n sqzact-baselines python"
+  ./ae/reproduce_all.sh
+
+The full driver runs smoke checks, simulator regeneration, SqzAct
+quantization/PPL evaluation, compensation fine-tuning, zero-shot evaluation,
+MANT/OliVe/W4A8 baselines, and final summary generation. The visualization
+pipeline is also one command:
+  ./ae/visualize_all.sh
+
+Hardware and runtime:
+- Smoke, summary, and default visualization are CPU-only and complete in under
+  one minute.
+- Simulator reproduction is CPU-only and usually takes a few minutes.
+- Short LLM checks need an NVIDIA GPU; 24 GB VRAM is enough for the smallest
+  reviewer targets.
+- Full 7B/8B PPL and zero-shot runs need 48-80 GB VRAM.
+- Full compensation fine-tuning is long-running; 2 x 80 GB GPUs are recommended
+  for 7B/8B models, with expected runtime from tens of minutes to several hours
+  per model-task pair.
+
+See INSTALL.md for environment setup, REQUIREMENTS.md for hardware/software
+requirements, RUNTIME.md for detailed estimates, STATUS.md for requested
+badges, and LICENSE for distribution terms.

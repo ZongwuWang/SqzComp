@@ -1,0 +1,30 @@
+SqzAct Artifact Requirements
+
+Hardware:
+- Smoke, log summary, and default visualization: CPU only, Python 3.8+.
+- Simulator: CPU only, 8 GB RAM recommended.
+- Short LLM checks on 0.5B/1.1B models: 1 NVIDIA GPU with 24 GB VRAM.
+- Full SqzAct PPL and zero-shot on 7B/8B models: 1 NVIDIA GPU with 48-80 GB
+  VRAM recommended.
+- Compensation fine-tuning: 2 x 80 GB GPUs recommended for 7B/8B models.
+- Disk: reserve at least 150 GB for default checkpoints, dataset caches, logs,
+  and generated figures. Optional saved_tensor workflows may need hundreds of
+  GB.
+
+Software:
+- Python 3.10 recommended for full reproduction.
+- SqzAct LLM environment: PyTorch 2.5.0 CUDA 12.1, transformers==4.53.1,
+  datasets==3.6.0, accelerate==1.8.1, lm-eval==0.4.4.
+- Baseline environment: PyTorch 2.5.0, transformers==4.40.0, datasets==3.6.0,
+  accelerate==1.10.0, plus mant_algo/requirements.txt.
+- Simulator environment: pandas, numpy, scipy, graphviz.
+
+Data/model access:
+- WikiText-2 is downloaded through Hugging Face datasets.
+- C4 is read from local gzipped JSON shards via SQZACT_C4_VALIDATION and
+  SQZACT_C4_TRAIN.
+- LLaMA, Qwen, Mistral, and related checkpoints must be obtained under their
+  licenses and placed on local storage.
+
+Use ./ae/reproduce_all.sh --estimate-only before launching long GPU phases.
+See REQUIREMENTS.md and RUNTIME.md for detailed tables.

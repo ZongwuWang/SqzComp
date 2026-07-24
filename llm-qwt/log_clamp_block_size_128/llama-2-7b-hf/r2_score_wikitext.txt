@@ -1,0 +1,489 @@
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[10000], ect_lyr=[10000]
+0 r2_score:        0.54183, quant_loss:      0.00007, qwt_mse:      0.00001
+1 r2_score:        0.64515, quant_loss:      0.11441, qwt_mse:      0.04051
+2 r2_score:        0.76844, quant_loss:      0.04229, qwt_mse:      0.00975
+3 r2_score:        0.26194, quant_loss:      0.02337, qwt_mse:      0.01438
+4 r2_score:        0.41195, quant_loss:      0.02487, qwt_mse:      0.01327
+5 r2_score:        0.26409, quant_loss:      0.02433, qwt_mse:      0.01621
+6 r2_score:        0.20728, quant_loss:      0.02265, qwt_mse:      0.01809
+7 r2_score:        0.17595, quant_loss:      0.02327, qwt_mse:      0.01882
+8 r2_score:        0.10443, quant_loss:      0.02547, qwt_mse:      0.02221
+9 r2_score:       -2.91552, quant_loss:      0.02916
+10 r2_score:       -0.80408, quant_loss:      0.03481
+11 r2_score:       -0.77334, quant_loss:      0.04047
+12 r2_score:        0.20045, quant_loss:      0.05039, qwt_mse:      0.03668
+13 r2_score:        0.06977, quant_loss:      0.04503, qwt_mse:      0.04046
+14 r2_score:       -0.15165, quant_loss:      0.04967
+15 r2_score:       -0.00076, quant_loss:      0.05779
+16 r2_score:       -0.08396, quant_loss:      0.07099
+17 r2_score:       -0.28899, quant_loss:      0.07935
+18 r2_score:        0.08503, quant_loss:      0.09559, qwt_mse:      0.08329
+19 r2_score:        0.06609, quant_loss:      0.10693, qwt_mse:      0.09694
+20 r2_score:        0.03569, quant_loss:      0.12996, qwt_mse:      0.12115
+21 r2_score:        0.03429, quant_loss:      0.15305, qwt_mse:      0.14408
+22 r2_score:        0.02885, quant_loss:      0.18596, qwt_mse:      0.17588
+23 r2_score:        0.02376, quant_loss:      0.21640, qwt_mse:      0.20706
+24 r2_score:        0.02523, quant_loss:      0.25167, qwt_mse:      0.24154
+25 r2_score:        0.02231, quant_loss:      0.28848, qwt_mse:      0.27723
+26 r2_score:        0.01618, quant_loss:      0.33622, qwt_mse:      0.32518
+27 r2_score:        0.02542, quant_loss:      0.38583, qwt_mse:      0.37016
+28 r2_score:        0.02152, quant_loss:      0.44407, qwt_mse:      0.42829
+29 r2_score:        0.02493, quant_loss:      0.51905, qwt_mse:      0.49722
+30 r2_score:        0.46376, quant_loss:      1.16471, qwt_mse:      0.61318
+31 r2_score:        0.10578, quant_loss:      1.34904, qwt_mse:      1.11116
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.54183, quant_loss:      0.00007
+1 r2_score:        0.67880, quant_loss:      0.04631
+2 r2_score:        0.87998, quant_loss:      0.00531
+3 r2_score:        0.85820, quant_loss:      0.00561
+4 r2_score:        0.83189, quant_loss:      0.00650, qwt_mse:      0.00105
+5 r2_score:        0.02509, quant_loss:      0.00201, qwt_mse:      0.00177
+6 r2_score:       -0.70901, quant_loss:      0.00293
+7 r2_score:       -0.51426, quant_loss:      0.00359
+8 r2_score:        0.18093, quant_loss:      0.00442, qwt_mse:      0.00321
+9 r2_score:        0.06652, quant_loss:      0.00521, qwt_mse:      0.00436
+10 r2_score:        0.16012, quant_loss:      0.00670, qwt_mse:      0.00505
+11 r2_score:        0.12154, quant_loss:      0.00744, qwt_mse:      0.00587
+12 r2_score:       -4.22353, quant_loss:      0.00865
+13 r2_score:       -0.37130, quant_loss:      0.00998
+14 r2_score:       -0.15503, quant_loss:      0.01155
+15 r2_score:       -0.04048, quant_loss:      0.01400
+16 r2_score:        0.07544, quant_loss:      0.01800, qwt_mse:      0.01402
+17 r2_score:        0.15115, quant_loss:      0.02153, qwt_mse:      0.01614
+18 r2_score:        0.07792, quant_loss:      0.02608, qwt_mse:      0.02110
+19 r2_score:        0.06479, quant_loss:      0.03168, qwt_mse:      0.02677
+20 r2_score:       -0.09694, quant_loss:      0.04149
+21 r2_score:        0.07358, quant_loss:      0.04645, qwt_mse:      0.03961
+22 r2_score:        0.05125, quant_loss:      0.05686, qwt_mse:      0.05035
+23 r2_score:        0.04194, quant_loss:      0.06874, qwt_mse:      0.06193
+24 r2_score:        0.04185, quant_loss:      0.08171, qwt_mse:      0.07463
+25 r2_score:        0.03643, quant_loss:      0.09720, qwt_mse:      0.08914
+26 r2_score:        0.03484, quant_loss:      0.11601, qwt_mse:      0.10712
+27 r2_score:        0.03243, quant_loss:      0.13661, qwt_mse:      0.12697
+28 r2_score:        0.03340, quant_loss:      0.16227, qwt_mse:      0.15113
+29 r2_score:        0.03874, quant_loss:      0.19633, qwt_mse:      0.18079
+30 r2_score:        0.71221, quant_loss:      0.74517, qwt_mse:      0.21387
+31 r2_score:        0.08716, quant_loss:      0.35999, qwt_mse:      0.32366
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[25, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.54183, quant_loss:      0.00007
+1 r2_score:        0.67880, quant_loss:      0.04631
+2 r2_score:        0.87998, quant_loss:      0.00531
+3 r2_score:        0.85820, quant_loss:      0.00561
+4 r2_score:        0.83189, quant_loss:      0.00650, qwt_mse:      0.00105
+5 r2_score:        0.02509, quant_loss:      0.00201, qwt_mse:      0.00177
+6 r2_score:       -0.70901, quant_loss:      0.00293
+7 r2_score:       -0.51426, quant_loss:      0.00359
+8 r2_score:        0.18093, quant_loss:      0.00442, qwt_mse:      0.00321
+9 r2_score:        0.06652, quant_loss:      0.00521, qwt_mse:      0.00436
+10 r2_score:        0.16012, quant_loss:      0.00670, qwt_mse:      0.00505
+11 r2_score:        0.12154, quant_loss:      0.00744, qwt_mse:      0.00587
+12 r2_score:       -4.22353, quant_loss:      0.00865
+13 r2_score:       -0.37130, quant_loss:      0.00998
+14 r2_score:       -0.15503, quant_loss:      0.01155
+15 r2_score:       -0.04048, quant_loss:      0.01400
+16 r2_score:        0.07544, quant_loss:      0.01800, qwt_mse:      0.01402
+17 r2_score:        0.15115, quant_loss:      0.02153, qwt_mse:      0.01614
+18 r2_score:        0.07792, quant_loss:      0.02608, qwt_mse:      0.02110
+19 r2_score:        0.06479, quant_loss:      0.03168, qwt_mse:      0.02677
+20 r2_score:       -0.09694, quant_loss:      0.04149
+21 r2_score:        0.07358, quant_loss:      0.04645, qwt_mse:      0.03961
+22 r2_score:        0.05125, quant_loss:      0.05686, qwt_mse:      0.05035
+23 r2_score:        0.04194, quant_loss:      0.06874, qwt_mse:      0.06193
+24 r2_score:        0.04185, quant_loss:      0.08171, qwt_mse:      0.07463
+25 r2_score:        0.02891, quant_loss:      0.08634, qwt_mse:      0.08351
+26 r2_score:        0.02864, quant_loss:      0.10994, qwt_mse:      0.10187
+27 r2_score:        0.03323, quant_loss:      0.13089, qwt_mse:      0.12133
+28 r2_score:        0.03430, quant_loss:      0.15608, qwt_mse:      0.14498
+29 r2_score:        0.03994, quant_loss:      0.18953, qwt_mse:      0.17402
+30 r2_score:        0.72184, quant_loss:      0.74358, qwt_mse:      0.20631
+31 r2_score:        0.08885, quant_loss:      0.34924, qwt_mse:      0.31343
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.54183, quant_loss:      0.00007
+1 r2_score:        0.67880, quant_loss:      0.04631
+2 r2_score:        0.87998, quant_loss:      0.00531
+3 r2_score:        0.85820, quant_loss:      0.00561
+4 r2_score:        0.83189, quant_loss:      0.00650, qwt_mse:      0.00105
+5 r2_score:        0.02509, quant_loss:      0.00201, qwt_mse:      0.00177
+6 r2_score:       -0.70901, quant_loss:      0.00293
+7 r2_score:       -0.51426, quant_loss:      0.00359
+8 r2_score:        0.18093, quant_loss:      0.00442, qwt_mse:      0.00321
+9 r2_score:        0.06652, quant_loss:      0.00521, qwt_mse:      0.00436
+10 r2_score:        0.16012, quant_loss:      0.00670, qwt_mse:      0.00505
+11 r2_score:        0.12154, quant_loss:      0.00744, qwt_mse:      0.00587
+12 r2_score:       -4.22353, quant_loss:      0.00865
+13 r2_score:       -0.37130, quant_loss:      0.00998
+14 r2_score:       -0.15503, quant_loss:      0.01155
+15 r2_score:       -0.04048, quant_loss:      0.01400
+16 r2_score:        0.07544, quant_loss:      0.01800, qwt_mse:      0.01402
+17 r2_score:        0.15115, quant_loss:      0.02153, qwt_mse:      0.01614
+18 r2_score:        0.07792, quant_loss:      0.02608, qwt_mse:      0.02110
+19 r2_score:        0.06479, quant_loss:      0.03168, qwt_mse:      0.02677
+20 r2_score:       -0.09694, quant_loss:      0.04149
+21 r2_score:        0.06417, quant_loss:      0.03807, qwt_mse:      0.03538
+22 r2_score:        0.04303, quant_loss:      0.05235, qwt_mse:      0.04646
+23 r2_score:        0.04238, quant_loss:      0.06454, qwt_mse:      0.05786
+24 r2_score:        0.04560, quant_loss:      0.07727, qwt_mse:      0.07009
+25 r2_score:        0.02917, quant_loss:      0.08135, qwt_mse:      0.07864
+26 r2_score:        0.02759, quant_loss:      0.10452, qwt_mse:      0.09672
+27 r2_score:        0.03617, quant_loss:      0.12515, qwt_mse:      0.11545
+28 r2_score:        0.03543, quant_loss:      0.14950, qwt_mse:      0.13848
+29 r2_score:        0.04111, quant_loss:      0.18219, qwt_mse:      0.16679
+30 r2_score:        0.72823, quant_loss:      0.73138, qwt_mse:      0.19821
+31 r2_score:        0.08955, quant_loss:      0.33692, qwt_mse:      0.30195
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.54183, quant_loss:      0.00007
+1 r2_score:        0.67880, quant_loss:      0.04631
+2 r2_score:        0.87998, quant_loss:      0.00531
+3 r2_score:        0.85820, quant_loss:      0.00561
+4 r2_score:        0.83189, quant_loss:      0.00650, qwt_mse:      0.00105
+5 r2_score:        0.02509, quant_loss:      0.00201, qwt_mse:      0.00177
+6 r2_score:       -0.70901, quant_loss:      0.00293
+7 r2_score:       -0.51426, quant_loss:      0.00359
+8 r2_score:        0.18093, quant_loss:      0.00442, qwt_mse:      0.00321
+9 r2_score:        0.06652, quant_loss:      0.00521, qwt_mse:      0.00436
+10 r2_score:        0.16012, quant_loss:      0.00670, qwt_mse:      0.00505
+11 r2_score:        0.12154, quant_loss:      0.00744, qwt_mse:      0.00587
+12 r2_score:       -4.22353, quant_loss:      0.00865
+13 r2_score:       -0.37130, quant_loss:      0.00998
+14 r2_score:       -0.15503, quant_loss:      0.01155
+15 r2_score:       -0.04048, quant_loss:      0.01400
+16 r2_score:        0.07544, quant_loss:      0.01800, qwt_mse:      0.01402
+17 r2_score:        0.15115, quant_loss:      0.02153, qwt_mse:      0.01614
+18 r2_score:        0.07792, quant_loss:      0.02608, qwt_mse:      0.02110
+19 r2_score:        0.06479, quant_loss:      0.03168, qwt_mse:      0.02677
+20 r2_score:       -0.09694, quant_loss:      0.04149
+21 r2_score:        0.06417, quant_loss:      0.03807, qwt_mse:      0.03538
+22 r2_score:        0.04303, quant_loss:      0.05235, qwt_mse:      0.04646
+23 r2_score:        0.04238, quant_loss:      0.06454, qwt_mse:      0.05786
+24 r2_score:        0.04560, quant_loss:      0.07727, qwt_mse:      0.07009
+25 r2_score:        0.02917, quant_loss:      0.08135, qwt_mse:      0.07864
+26 r2_score:        0.02759, quant_loss:      0.10452, qwt_mse:      0.09672
+27 r2_score:        0.02821, quant_loss:      0.11181, qwt_mse:      0.10838
+28 r2_score:        0.02858, quant_loss:      0.14188, qwt_mse:      0.13200
+29 r2_score:        0.04241, quant_loss:      0.17508, qwt_mse:      0.15974
+30 r2_score:        0.73700, quant_loss:      0.72524, qwt_mse:      0.19021
+31 r2_score:        0.09145, quant_loss:      0.32589, qwt_mse:      0.29147
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.54297, quant_loss:      0.00007
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.50509, quant_loss:      0.00007
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.50509, quant_loss:      0.00007
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.50509, quant_loss:      0.00007
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.55655, quant_loss:      0.00007
+1 r2_score:        0.70879, quant_loss:      0.04513
+2 r2_score:        0.91210, quant_loss:      0.00531
+3 r2_score:        0.88685, quant_loss:      0.00561
+4 r2_score:        0.85954, quant_loss:      0.00649, qwt_mse:      0.00087
+5 r2_score:       -0.68592, quant_loss:      0.00183
+6 r2_score:        0.19798, quant_loss:      0.00226, qwt_mse:      0.00152
+7 r2_score:       -0.73272, quant_loss:      0.00291
+8 r2_score:        0.06147, quant_loss:      0.00365, qwt_mse:      0.00298
+9 r2_score:        0.01836, quant_loss:      0.00494, qwt_mse:      0.00435
+10 r2_score:        0.21711, quant_loss:      0.00688, qwt_mse:      0.00485
+11 r2_score:        0.04161, quant_loss:      0.00732, qwt_mse:      0.00627
+12 r2_score:        0.06583, quant_loss:      0.00906, qwt_mse:      0.00765
+13 r2_score:        0.06083, quant_loss:      0.01086, qwt_mse:      0.00919
+14 r2_score:    -1272.48145, quant_loss:      0.01317
+15 r2_score:       -0.24881, quant_loss:      0.01551
+16 r2_score:        0.15746, quant_loss:      0.01953, qwt_mse:      0.01418
+17 r2_score:        0.15838, quant_loss:      0.02168, qwt_mse:      0.01613
+18 r2_score:        0.03873, quant_loss:      0.02598, qwt_mse:      0.02189
+19 r2_score:       -2.74806, quant_loss:      0.03242
+20 r2_score:        0.10164, quant_loss:      0.03998, qwt_mse:      0.03214
+21 r2_score:        0.07628, quant_loss:      0.03759, qwt_mse:      0.03462
+22 r2_score:       -0.95687, quant_loss:      0.05102
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+23 r2_score:        0.38143, quant_loss:      0.01322, qwt_mse:      0.00983
+24 r2_score:       -3.97575, quant_loss:      0.02412
+25 r2_score:        0.93119, quant_loss:      0.01885, qwt_mse:      0.00214
+26 r2_score:        0.93591, quant_loss:      0.01975, qwt_mse:      0.00178
+27 r2_score:        0.93591, quant_loss:      0.00631, qwt_mse:      0.00070
+28 r2_score:        0.81392, quant_loss:      0.02078, qwt_mse:      0.00644
+29 r2_score:        0.85120, quant_loss:      0.03338, qwt_mse:      0.00653
+30 r2_score:        0.09479, quant_loss:      0.43603, qwt_mse:      0.75152
+31 r2_score:        0.98935, quant_loss:      0.37778, qwt_mse:      0.00732
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+23 r2_score:        0.38143, quant_loss:      0.01322, qwt_mse:      0.00983
+24 r2_score:       -3.97575, quant_loss:      0.02412
+25 r2_score:        0.93119, quant_loss:      0.01885, qwt_mse:      0.00214
+26 r2_score:        0.93591, quant_loss:      0.01975, qwt_mse:      0.00178
+27 r2_score:        0.93591, quant_loss:      0.00631, qwt_mse:      0.00070
+28 r2_score:        0.81392, quant_loss:      0.02078, qwt_mse:      0.00644
+29 r2_score:        0.85120, quant_loss:      0.03338, qwt_mse:      0.00653
+30 r2_score:        0.09479, quant_loss:      0.43603, qwt_mse:      0.75152
+31 r2_score:        0.98935, quant_loss:      0.37778, qwt_mse:      0.00732
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369
+16 r2_score:        0.89893, quant_loss:      0.01094, qwt_mse:      0.00134
+17 r2_score:       -1.30109, quant_loss:      0.00859
+18 r2_score:        0.80178, quant_loss:      0.01221, qwt_mse:      0.00278
+19 r2_score:        0.93732, quant_loss:      0.01180, qwt_mse:      0.00093
+20 r2_score:        0.94181, quant_loss:      0.01209, qwt_mse:      0.00093
+21 r2_score:        0.30554, quant_loss:      0.00310, qwt_mse:      0.00352
+22 r2_score:        0.94439, quant_loss:      0.01609, qwt_mse:      0.00106
+23 r2_score:        0.38143, quant_loss:      0.01322, qwt_mse:      0.00983
+24 r2_score:       -3.97575, quant_loss:      0.02412
+25 r2_score:        0.93119, quant_loss:      0.01885, qwt_mse:      0.00214
+26 r2_score:        0.93591, quant_loss:      0.01975, qwt_mse:      0.00178
+27 r2_score:        0.93591, quant_loss:      0.00631, qwt_mse:      0.00070
+28 r2_score:        0.81392, quant_loss:      0.02078, qwt_mse:      0.00644
+29 r2_score:        0.85120, quant_loss:      0.03338, qwt_mse:      0.00653
+30 r2_score:        0.09479, quant_loss:      0.43603, qwt_mse:      0.75152
+31 r2_score:        0.98935, quant_loss:      0.37778, qwt_mse:      0.00732
+
+==========train clamp qwt=====wikitext======= lyr_qt_qwt=[21, 25, 27, 30, 31], ect_lyr=[0, 1, 2, 3]
+0 r2_score:        0.69741, quant_loss:      0.00007
+1 r2_score:        0.58312, quant_loss:      0.05293
+2 r2_score:        0.98147, quant_loss:      0.00844
+3 r2_score:      -10.83358, quant_loss:      0.00875
+4 r2_score:        0.95154, quant_loss:      0.00957, qwt_mse:      0.00083
+5 r2_score:       -0.81863, quant_loss:      0.00176
+6 r2_score:        0.89639, quant_loss:      0.00228, qwt_mse:      0.00031
+7 r2_score:        0.85822, quant_loss:      0.00155, qwt_mse:      0.00025
+8 r2_score:        0.91878, quant_loss:      0.00184, qwt_mse:      0.00018
+9 r2_score:       -2.34832, quant_loss:      0.00195
+10 r2_score:        0.97313, quant_loss:      0.00293, qwt_mse:      0.00009
+11 r2_score:        0.82589, quant_loss:      0.00255, qwt_mse:      0.00045
+12 r2_score:        0.76671, quant_loss:      0.00318, qwt_mse:      0.00085
+13 r2_score:        0.95934, quant_loss:      0.00406, qwt_mse:      0.00018
+14 r2_score:      -31.03207, quant_loss:      0.00409
+15 r2_score:        0.53125, quant_loss:      0.00635, qwt_mse:      0.00369

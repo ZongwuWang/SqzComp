@@ -1,0 +1,1 @@
+qnt qwt PPL: 13.869482040405273, trn_spls=256, lyr_qt_qwt=[2, 14, 22, 23], ect_lyr=[10000]

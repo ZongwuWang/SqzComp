@@ -1,0 +1,3 @@
+CUDA_VISIBLE_DEVICES=0 TOKENIZERS_PARALLELISM=false python mycode/lm_eval_llm.py --model_name=Mistral-7B-v0.3 --task=boolq --eval_clamp_qwt --save_tensor
+---eval Mistral-7B-v0.3 clamp qwt---
+[36mTime elapsed: 0h-39m[0m

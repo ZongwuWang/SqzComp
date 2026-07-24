@@ -1,0 +1,14 @@
+base PPL: 5.093084812164307
+W4A8 PPL: 5.322741985321045
+clamp PPL CBS=64: 5.974799633026123
+>>> RUNNING TIME wikitext: 0h-6m-17s  08/30/2025, 11:30:52
+
+clp qwt PPL CBS=64: 5.654255390167236, trn_spls=128, lyr_qt_qwt=[1, 18, 20, 36, 37], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-26m-50s  08/30/2025, 14:09:53
+
+clp qwt PPL CBS=64: 5.52158784866333, trn_spls=256, lyr_qt_qwt=[1, 18, 20, 36, 37, 38, 39], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-36m-26s  09/03/2025, 17:27:09
+
+clp qwt PPL CBS=64: 5.391315460205078, trn_spls=256, lyr_qt_qwt=[1, 18, 20, 36, 37, 38, 39], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-34m-36s  09/03/2025, 18:56:40
+

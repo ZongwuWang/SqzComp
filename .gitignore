@@ -1,0 +1,33 @@
+# OS junk
+.DS_Store
+
+# Python environments and caches
+.venv-ae/
+.ae_lm_eval_044/
+simulator/.venv/
+**/__pycache__/
+*.egg-info/
+
+# Model checkpoints (licensed, large — download from public Hugging Face sources)
+models/
+
+# LaTeX build artifacts (scoped by name; preserved experiment logs use *.log)
+SqzActArtifactEvaluationGuide.aux
+SqzActArtifactEvaluationGuide.log
+SqzActArtifactEvaluationGuide.out
+
+# Non-essential saved webpage
+Call for Artifacts - CASES - Embedded Systems Week.mhtml
+
+# Internal Chinese guide and LaTeX/Markdown sources of the AE appendix (not for upload)
+AE_GUIDE_CN.md
+SqzActArtifactEvaluationGuide.md
+SqzActArtifactEvaluationGuide.tex
+
+# Profiler traces, task-list dumps, and standalone debug logs
+llm-qwt/ts/
+llm-qwt/lm_tasks.txt
+mant_algo/123.log
+
+# Local AE reproduction run logs (submitted logs live under llm-qwt/log* and mant_algo/log*)
+ae/logs/

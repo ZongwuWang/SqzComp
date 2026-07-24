@@ -1,0 +1,27 @@
+SqzAct Artifact Status
+
+Requested CASES badges:
+- Artifacts Available
+- Artifacts Evaluated - Reusable
+- Results Validated - Reproduced
+
+Rationale:
+- The package includes the paper PDF, source code, preserved logs, simulator
+  outputs, AE scripts, documentation, and license.
+- README/INSTALL/REQUIREMENTS/STATUS are present as CASES-compatible files,
+  with fuller Markdown versions in README.md, INSTALL.md, REQUIREMENTS.md, and
+  STATUS.md.
+- ae/reproduce_all.sh provides one-command reproduction for smoke checks,
+  simulator, SqzAct quantization/PPL, compensation fine-tuning, zero-shot
+  evaluation, baselines, and final summaries.
+- ae/visualize_all.sh provides one-command visualization under ae/figures/.
+- ae/ae_resource_estimate.py and RUNTIME.md document hardware resources and
+  expected runtime before reviewers launch long GPU phases.
+
+Known constraints:
+- Full LLM reproduction is computationally expensive and depends on external
+  model licenses and local checkpoint access.
+- Full fine-tuning on 7B/8B models is a long GPU job; 2 x 80 GB GPUs are the
+  recommended configuration.
+- The simulator appends to simulator/results/my_res.csv; preserve the submitted
+  CSV before comparing fresh full simulator runs with packaged outputs.

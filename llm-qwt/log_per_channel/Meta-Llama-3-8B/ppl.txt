@@ -1,0 +1,48 @@
+base PPL: 6.138255596160889
+W4A4 PPL: 193.70132446289062
+quant PPL: 8.668805122375488
+clamp PPL: 15.989036560058594
+clp qwt PPL: 8.77601146697998, trn_spls=128, lyr_qt_qwt=[27, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME: 0h-12m-9s  07/12/2025, 22:10:14
+
+============== C4 ======================
+base PPL: 8.926572799682617
+W4A4 PPL: 148.46327209472656
+quant PPL: 12.334769248962402
+clamp PPL: 22.861125946044922
+clp qwt PPL: 11.85046100616455, trn_spls=128, lyr_qt_qwt=[23, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME: 0h-10m-14s  07/15/2025, 15:03:48
+
+
+trd wikitext PPL: 8.641962051391602, epchs=1, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-21m-51s  07/23/2025, 16:21:43
+
+trd wikitext PPL: 8.641962051391602, epchs=1, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-21m-59s  07/23/2025, 19:43:00
+
+trd wikitext PPL: 8.643400192260742, epchs=2, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-31m-52s  07/23/2025, 20:50:46
+
+trd wikitext PPL: 8.684831619262695, epchs=3, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-41m-29s  07/23/2025, 22:22:33
+
+trd wikitext PPL: 8.723315238952637, epchs=4, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 0h-50m-53s  07/24/2025, 00:13:19
+
+trd wikitext PPL: 8.78066635131836, epchs=5, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME wikitext: 1h-0m-21s  07/24/2025, 02:27:34
+
+trd c4 PPL: 11.860651016235352, epchs=1, trn_bth_size=8, grat_acc_stp=32 lrn_rate=5e-06
+>>> RUNNING TIME c4: 1h-38m-35s  07/24/2025, 10:51:45
+
+>>> RUNNING TIME wikitext: 0h-9m-56s  07/29/2025, 10:47:56
+
+base PPL: 4.48686408996582
+>>> RUNNING TIME wikitext: 0h-1m-18s  07/29/2025, 12:52:33
+
+trd c4 PPL: 11.7509765625, epchs=1, trn_bth_size=8, grat_acc_stp=64 lrn_rate=5e-06
+>>> RUNNING TIME c4: 1h-36m-59s  07/30/2025, 17:13:28
+
+trd c4 PPL: 11.836800575256348, epchs=2, trn_bth_size=8, grat_acc_stp=64 lrn_rate=5e-06
+>>> RUNNING TIME c4: 2h-59m-14s  07/30/2025, 18:52:57
+

@@ -1,0 +1,32 @@
+base PPL: 6.8504438400268555
+W4A4 PPL: 16155.5458984375
+quant PPL: 9.295578956604004
+clamp PPL: 15.753663063049316
+clp qwt PPL: 9.403059959411621, trn_spls=128, lyr_qt_qwt=[23, 24, 25, 26, 27], ect_lyr=[10000]
+>>> RUNNING TIME: 0h-10m-58s  07/12/2025, 22:33:14
+
+============== C4 ======================
+base PPL: 10.44494342803955
+W4A4 PPL: 15206.53125
+quant PPL: 13.368762016296387
+clamp PPL: 22.313634872436523
+clp qwt PPL: 12.16762924194336, trn_spls=128, lyr_qt_qwt=[23, 24, 25, 26, 27], ect_lyr=[10000]
+>>> RUNNING TIME: 0h-8m-44s  07/15/2025, 15:24:04
+
+
+trd wikitext PPL: 9.038590431213379, epchs=1, trn_bth_size=8, grat_acc_stp=32 lrn_rate=8e-06
+>>> RUNNING TIME wikitext: 0h-19m-1s  07/28/2025, 10:04:09
+
+trd wikitext PPL: 9.030069351196289, epchs=2, trn_bth_size=8, grat_acc_stp=32 lrn_rate=8e-06
+>>> RUNNING TIME wikitext: 0h-28m-59s  07/28/2025, 10:23:56
+
+trd wikitext PPL: 9.056672096252441, epchs=3, trn_bth_size=8, grat_acc_stp=32 lrn_rate=8e-06
+>>> RUNNING TIME wikitext: 0h-36m-17s  07/28/2025, 10:53:13
+
+trd c4 PPL: 12.004831314086914, epchs=1, trn_bth_size=8, grat_acc_stp=32 lrn_rate=3e-06
+>>> RUNNING TIME c4: 1h-23m-10s  07/29/2025, 00:01:30
+
+trd c4 PPL: 12.138335227966309, epchs=2, trn_bth_size=8, grat_acc_stp=32 lrn_rate=3e-06
+>>> RUNNING TIME c4: 2h-34m-58s  07/29/2025, 02:31:46
+
+

@@ -1,0 +1,9 @@
+W4A8 PPL: 6.806638240814209
+clamp PPL: 11.361149787902832
+clp qwt PPL: 9.604299545288086, trn_spls=128, lyr_qt_qwt=[10000], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-16m-56s  08/18/2025, 16:36:52
+
+clp qwt PPL: 6.85341215133667, trn_spls=128, lyr_qt_qwt=[12, 13, 14, 17, 19, 21, 25, 26, 27, 28, 29, 30, 31], ect_lyr=[0, 1, 2]
+>>> RUNNING TIME wikitext: 0h-11m-40s  08/20/2025, 13:30:37
+
+

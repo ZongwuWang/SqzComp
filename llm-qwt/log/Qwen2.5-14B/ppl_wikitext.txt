@@ -1,0 +1,6 @@
+clamp PPL CBS=64: 8.226369857788086
+>>> RUNNING TIME wikitext: 0h-6m-17s  08/30/2025, 11:46:08
+
+clp qwt PPL CBS=64: 26.714998245239258, trn_spls=128, lyr_qt_qwt=[10000], ect_lyr=[10000]
+>>> RUNNING TIME wikitext: 0h-26m-59s  08/30/2025, 15:03:26
+

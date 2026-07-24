@@ -1,0 +1,56 @@
+SqzAct Artifact Installation Notes
+
+The full installation tutorial is in INSTALL.md. This file is intentionally
+self-contained for CASES Artifact Evaluation reviewers.
+
+1. CPU smoke, summary, and visualization environment:
+   python3 -m venv .venv-ae
+   . .venv-ae/bin/activate
+   pip install --upgrade pip
+   pip install matplotlib numpy
+   ./ae/smoke.sh
+   ./ae/visualize_all.sh
+
+2. Simulator environment:
+   cd simulator
+   python3 -m venv .venv
+   . .venv/bin/activate
+   pip install --upgrade pip
+   pip install -r requirements.txt
+   python test.py
+   python run.py
+   cd ..
+   python3 ae/ae_summarize.py --hardware-only
+
+3. SqzAct LLM environment:
+   cd llm-qwt
+   conda env create -f environment.yml
+   conda activate qwen
+   pip install -r requirements.txt
+   cd ..
+
+4. Baseline environment:
+   cd mant_algo
+   conda create -n sqzact-baselines python=3.10 -y
+   conda activate sqzact-baselines
+   pip install --upgrade pip
+   pip install -r requirements.txt
+   pip install -e .
+   cd ..
+
+5. Required paths before full reproduction:
+   export SQZACT_MODEL_ROOT=/path/to/huggingface/checkpoints
+   export SQZACT_C4_VALIDATION=/path/to/c4-validation.00000-of-00008.json.gz
+   export SQZACT_C4_TRAIN=/path/to/c4-train.00000-of-01024.json.gz
+   export SQZACT_LLM_PYTHON="conda run -n qwen python"
+   export SQZACT_BASELINE_PYTHON="conda run -n sqzact-baselines python"
+
+6. Estimate and run:
+   ./ae/reproduce_all.sh --estimate-only
+   ./ae/reproduce_all.sh --dry-run
+   ./ae/reproduce_all.sh
+
+The full driver wraps quantization, compensation fine-tuning, PPL evaluation,
+zero-shot evaluation, baselines, simulator runs, and final summaries. For
+smaller reviewer runs, use:
+   ./ae/reproduce_all.sh --phase smoke,simulator,sqzact,summary --models TinyLlama-1.1B-Chat-v1.0 --tasks wikitext --n-samples 8

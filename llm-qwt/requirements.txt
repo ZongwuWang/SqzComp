@@ -1,0 +1,12 @@
+accelerate==1.8.1
+datasets==3.6.0
+huggingface-hub==0.33.2
+lm-eval==0.4.4
+numpy==2.0.1
+peft==0.16.0
+safetensors==0.5.3
+sentencepiece==0.2.0
+tokenizers==0.21.2
+torch==2.5.0
+tqdm==4.67.1
+transformers==4.53.1

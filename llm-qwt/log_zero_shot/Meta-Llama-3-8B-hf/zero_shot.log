@@ -1,0 +1,124 @@
+base
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.8081|±  |0.0081|
+|        |       |none  |     0|acc_norm|↑  |0.7774|±  |0.0085|
+W4A8
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.7715|±  |0.0086|
+|        |       |none  |     0|acc_norm|↑  |0.7492|±  |0.0089|
+clamp PPL CBS=64
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.6044|±  |0.0100|
+|        |       |none  |     0|acc_norm|↑  |0.5657|±  |0.0102|
+batch_size=32 samples=80/510
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.7496|±  |0.0089|
+|        |       |none  |     0|acc_norm|↑  |0.7235|±  |0.0092|
+>>> RUNNING TIME arc_easy: 1h-31m-9s  03/20/2026, 10:13:48
+
+base
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.5213|±  |0.0146|
+|             |       |none  |     0|acc_norm|↑  |0.5401|±  |0.0146|
+W4A8
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4462|±  |0.0145|
+|             |       |none  |     0|acc_norm|↑  |0.4863|±  |0.0146|
+clamp PPL CBS=64
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.3174|±  |0.0136|
+|             |       |none  |     0|acc_norm|↑  |0.3652|±  |0.0141|
+batch_size=32 samples=80/270
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4488|±  |0.0145|
+|             |       |none  |     0|acc_norm|↑  |0.4855|±  |0.0146|
+>>> RUNNING TIME arc_challenge: 0h-56m-34s  03/20/2026, 11:45:10
+
+base
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.6052|±  |0.0049|
+|         |       |none  |     0|acc_norm|↑  |0.7931|±  |0.0040|
+W4A8
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.5679|±  |0.0049|
+|         |       |none  |     0|acc_norm|↑  |0.7542|±  |0.0043|
+clamp PPL CBS=64
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.4619|±  |0.0050|
+|         |       |none  |     0|acc_norm|↑  |0.6285|±  |0.0048|
+batch_size=32 samples=80/2510
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.5585|±  |0.0050|
+|         |       |none  |     0|acc_norm|↑  |0.7384|±  |0.0044|
+>>> RUNNING TIME hellaswag: 5h-8m-48s  03/20/2026, 12:41:50
+
+base
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7862|±  |0.0096|
+|     |       |none  |     0|acc_norm|↑  |0.8074|±  |0.0092|
+W4A8
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7606|±  |0.0100|
+|     |       |none  |     0|acc_norm|↑  |0.7639|±  |0.0099|
+clamp PPL CBS=64
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.6926|±  |0.0108|
+|     |       |none  |     0|acc_norm|↑  |0.7106|±  |0.0106|
+batch_size=32 samples=80/230
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7748|±  |0.0097|
+|     |       |none  |     0|acc_norm|↑  |0.7840|±  |0.0096|
+>>> RUNNING TIME piqa: 0h-35m-45s  03/20/2026, 17:50:45
+
+base
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.7293|±  |0.0125|
+W4A8
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value|   |Stderr|
+|----------|------:|------|-----:|------|---|----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.704|±  |0.0128|
+clamp PPL CBS=64
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.6164|±  |0.0137|
+batch_size=32 samples=80/160
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.7159|±  |0.0127|
+>>> RUNNING TIME winogrande: 0h-28m-46s  03/20/2026, 18:26:36
+
+base
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.8183|±  |0.0067|
+W4A8
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7477|±  |0.0076|
+clamp PPL CBS=64
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.6896|±  |0.0081|
+batch_size=32 samples=80/206
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7936|±  |0.0071|
+>>> RUNNING TIME boolq: 0h-55m-39s  03/21/2026, 00:09:24
+

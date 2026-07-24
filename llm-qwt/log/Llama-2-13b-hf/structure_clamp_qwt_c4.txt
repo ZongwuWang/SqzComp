@@ -1,0 +1,156 @@
+<class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'>
+
+LlamaForCausalLM(
+  (model): LlamaModel(
+    (embed_tokens): Embedding(32000, 5120)
+    (layers): ModuleList(
+      (0-6): 7 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (7-17): 11 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (18): LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (19-20): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (21-22): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (23-24): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (25-26): 2 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (27-34): 8 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=True)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=True)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+      (35-39): 5 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (k_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (v_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (o_proj): quantLinear(in_features=5120, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (up_proj): quantLinear(in_features=5120, out_features=13824, bias=False, quant_en=True, clamp_quant=False)
+          (down_proj): quantLinear(in_features=13824, out_features=5120, bias=False, quant_en=True, clamp_quant=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((5120,), eps=1e-05)
+      )
+    )
+    (norm): LlamaRMSNorm((5120,), eps=1e-05)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (lm_head): Linear(in_features=5120, out_features=32000, bias=False)
+)

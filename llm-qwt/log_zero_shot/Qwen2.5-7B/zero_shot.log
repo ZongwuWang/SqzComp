@@ -1,0 +1,187 @@
+base
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.8051|±  |0.0081|
+|        |       |none  |     0|acc_norm|↑  |0.7748|±  |0.0086|
+W4A8
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.7412|±  |0.0090|
+|        |       |none  |     0|acc_norm|↑  |0.6965|±  |0.0094|
+clamp PPL CBS=64
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.6582|±  |0.0097|
+|        |       |none  |     0|acc_norm|↑  |0.6355|±  |0.0099|
+>>> RUNNING TIME arc_easy: 0h-8m-15s  03/19/2026, 09:37:09
+
+base
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4795|±  |0.0146|
+|             |       |none  |     0|acc_norm|↑  |0.5111|±  |0.0146|
+W4A8
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4232|±  |0.0144|
+|             |       |none  |     0|acc_norm|↑  |0.4599|±  |0.0146|
+clamp PPL CBS=64
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.3823|±  |0.0142|
+|             |       |none  |     0|acc_norm|↑  |0.4241|±  |0.0144|
+>>> RUNNING TIME arc_challenge: 0h-5m-3s  03/19/2026, 09:45:30
+
+base
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.6002|±  |0.0049|
+|         |       |none  |     0|acc_norm|↑  |0.7890|±  |0.0041|
+W4A8
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.5542|±  |0.0050|
+|         |       |none  |     0|acc_norm|↑  |0.7511|±  |0.0043|
+clamp PPL CBS=64
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.4894|±  |0.0050|
+|         |       |none  |     0|acc_norm|↑  |0.6742|±  |0.0047|
+>>> RUNNING TIME hellaswag: 0h-42m-53s  03/19/2026, 09:50:39
+
+base
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7867|±  |0.0096|
+|     |       |none  |     0|acc_norm|↑  |0.7987|±  |0.0094|
+W4A8
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7633|±  |0.0099|
+|     |       |none  |     0|acc_norm|↑  |0.7688|±  |0.0098|
+clamp PPL CBS=64
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7198|±  |0.0105|
+|     |       |none  |     0|acc_norm|↑  |0.7225|±  |0.0104|
+>>> RUNNING TIME piqa: 0h-4m-16s  03/19/2026, 10:33:38
+
+base
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.7309|±  |0.0125|
+W4A8
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.6393|±  |0.0135|
+clamp PPL CBS=64
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.6085|±  |0.0137|
+>>> RUNNING TIME winogrande: 0h-3m-9s  03/19/2026, 10:38:00
+
+base
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.8471|±  |0.0063|
+W4A8
+|Tasks|Version|Filter|n-shot|Metric|   |Value|   |Stderr|
+|-----|------:|------|-----:|------|---|----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |  0.8|±  | 0.007|
+clamp PPL CBS=64
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7037|±  | 0.008|
+>>> RUNNING TIME boolq: 0h-6m-43s  03/19/2026, 10:41:16
+
+batch_size=32 samples=80/512
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.7521|±  |0.0089|
+|        |       |none  |     0|acc_norm|↑  |0.7239|±  |0.0092|
+>>> RUNNING TIME arc_easy: 0h-42m-46s  03/20/2026, 04:38:09
+
+batch_size=32 samples=80/270
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4488|±  |0.0145|
+|             |       |none  |     0|acc_norm|↑  |0.4778|±  |0.0146|
+>>> RUNNING TIME arc_challenge: 0h-32m-3s  03/20/2026, 05:21:02
+
+batch_size=32 samples=80/2510
+|  Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|---------|------:|------|-----:|--------|---|-----:|---|-----:|
+|hellaswag|      1|none  |     0|acc     |↑  |0.5240|±  |0.0050|
+|         |       |none  |     0|acc_norm|↑  |0.7061|±  |0.0045|
+>>> RUNNING TIME hellaswag: 2h-54m-30s  03/20/2026, 05:53:13
+
+batch_size=32 samples=80/230
+|Tasks|Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-----|------:|------|-----:|--------|---|-----:|---|-----:|
+|piqa |      1|none  |     0|acc     |↑  |0.7655|±  |0.0099|
+|     |       |none  |     0|acc_norm|↑  |0.7797|±  |0.0097|
+>>> RUNNING TIME piqa: 0h-28m-6s  03/20/2026, 08:47:52
+
+batch_size=32 samples=80/160
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.6314|±  |0.0136|
+>>> RUNNING TIME winogrande: 0h-23m-14s  03/20/2026, 09:16:04
+
+batch_size=32 samples=80/160
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.5935|±  |0.0138|
+>>> RUNNING TIME winogrande: 0h-25m-27s  03/21/2026, 10:56:11
+
+batch_size=32 samples=80/160
+|  Tasks   |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|----------|------:|------|-----:|------|---|-----:|---|-----:|
+|winogrande|      1|none  |     0|acc   |↑  |0.6314|±  |0.0136|
+>>> RUNNING TIME winogrande: 0h-25m-48s  03/21/2026, 11:29:35
+
+base
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.8047|±  |0.0081|
+|        |       |none  |     0|acc_norm|↑  |0.7761|±  |0.0086|
+>>> RUNNING TIME arc_easy: 0h-2m-5s  03/21/2026, 12:01:51
+
+base
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4761|±  |0.0146|
+|             |       |none  |     0|acc_norm|↑  |0.5111|±  |0.0146|
+>>> RUNNING TIME arc_challenge: 0h-1m-26s  03/21/2026, 12:04:02
+
+batch_size=32 samples=80/512
+| Tasks  |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|--------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_easy|      1|none  |     0|acc     |↑  |0.7517|±  |0.0089|
+|        |       |none  |     0|acc_norm|↑  |0.7168|±  |0.0092|
+>>> RUNNING TIME arc_easy: 0h-48m-31s  03/21/2026, 12:05:51
+
+batch_size=32 samples=80/270
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |     0|acc     |↑  |0.4377|±  |0.0145|
+|             |       |none  |     0|acc_norm|↑  |0.4761|±  |0.0146|
+>>> RUNNING TIME arc_challenge: 0h-33m-58s  03/21/2026, 12:54:30
+
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.8459|±  |0.0063|
+W4A8
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7982|±  | 0.007|
+clamp PPL CBS=64
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7012|±  | 0.008|
+batch_size=32 samples=80/206
+|Tasks|Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|-----|------:|------|-----:|------|---|-----:|---|-----:|
+|boolq|      2|none  |     0|acc   |↑  |0.7847|±  |0.0072|
+>>> RUNNING TIME boolq: 1h-4m-45s  03/20/2026, 23:04:32
+
